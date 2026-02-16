@@ -1,0 +1,544 @@
+patient_id,meal_time,food_text,llm_nutrition,baseline_glucose,max_glucose,glucose_rise,spike_duration_min,danger_score,is_spike
+2215,2023-06-19 07:10:00,"06/19/2023
+7:10 am | Egg omelet with bell pepper and pepper jack cheese
+Coffee with milk & vanilla cream
+Toast with almond butter | 3 egg whites, 1 tsp olive oil, ½ slice pepper jack
+½ cup chopped pepper 
+1 slice light Pepperidge Farm toast with ½ tbsp almond butter
+½ cup coffee, 2 tbsp vanilla creamer
+½ cup 2% Fairlife milk | Cooked eggs in skillet with olive oil and fresh bell peppers.  Added ½ slice pepper jack cheese | Myself | 20 min standing for morning routine
+15 min walking dog
+10 min preparing breakfast | 1+ hours standing cleaning kitchen, dusting, vacuuming, mopping","Ingredients:
+- 3 egg whites
+- 1 tsp olive oil
+- ½ slice pepper jack cheese (approximately 30g)
+- ½ cup chopped bell pepper
+- 1 slice light Pepperidge Farm bread
+- ½ tbsp",88.0,101.0,13.0,0,0.0,0
+2215,2023-06-20 08:25:00,"06/20/2023
+8:25 am | Egg omelet with bell pepper and pepper jack cheese
+Coffee with milk & hazelnut cream
+Toast with almond butter | 3 egg whites, 1 tsp olive oil, ½ slice pepper jack
+½ cup chopped pepper 
+1 slice light Pepperidge Farm toast with ½ tbsp almond butter
+½ cup coffee, 2 tbsp hazelnut creamer
+½ cup 2% Fairlife milk | Cooked eggs in skillet with olive oil and fresh bell peppers.  Added ½ slice pepper jack cheese | Myself | 20 min standing for morning routine
+15 min walking dog
+10 min preparing breakfast | 20 min standing cleaning kitchen
+30 min sitting using PC","Ingredients:
+- 3 egg whites
+- 1 tsp olive oil
+- ½ slice pepper jack cheese (approximately 30g)
+- ½ cup chopped bell pepper
+- 1 slice light Pepperidge Farm toast
+- ½ tbsp",102.0,112.0,10.0,0,0.0,0
+2215,2023-06-21 07:15:00,"06/21/2023
+7:15 am | Egg omelet with bell pepper and pepper jack cheese
+Coffee with milk & hazelnut cream
+Toast with almond butter | 3 egg whites, 1 tsp olive oil, ½ slice pepper jack
+½ cup chopped pepper 
+1 slice light Pepperidge Farm toast with ½ tbsp almond butter
+½ cup coffee, 2 tbsp hazelnut creamer
+½ cup 2% Fairlife milk | Cooked eggs in skillet with olive oil and fresh bell peppers.  Added ½ slice pepper jack cheese | Myself | 20 min standing for morning routine
+15 min walking dog
+10 min preparing breakfast | 20 min standing cleaning kitchen
+40 min sitting using PC","Ingredients:
+- 3 egg whites
+- 1 tsp olive oil
+- ½ slice pepper jack cheese (approximately 30g)
+- ½ cup chopped bell pepper
+- 1 slice light Pepperidge Farm bread
+- ½ tbsp",90.0,102.0,12.0,0,0.0,0
+2216,2023-06-08 11:50:00,6/8/23/11:50am | Yoghurt and Kind Peanut Cluster topping | 1 container of Yoghurt and about ½ cup peanut clusters topping | From containers | myself | Walked from office to kitchen | Worked in office,"Ingredients:
+- Yoghurt: Ingredients may vary depending on the brand, but typically include milk, live active cultures, and sugar. Some may also contain flavors, stabilizers, and thickeners.
+- Kind Peanut Cluster topping: Pe",120.0,126.0,6.0,0,0.0,0
+2216,2023-06-08 19:10:00,"6/8/23/7:10pm | Cheeseburger
+Onion Rings
+Iced Tea
+Ice Cream Concrete with Reese | 1 Cheeseburger
+½ order of onion rings
+½ concrete | Hwy 55 | Hwy 55 | Sat in car | Sat in car","Ingredients:
+- Beef patty
+- Bun or bun substitute (lettuce, tomato, etc. for a lettuce wrap cheeseburger)
+- Cheese slice(s)
+- Onion rings (battered and fried)
+- I",89.0,166.0,77.0,55,9130.0,1
+2216,2023-06-09 14:30:00,"6/9/23/2:30pm
+
+
+
+
+
+
+
+
+
+
+
+3pm | Spaghetti Squash
+Water
+
+
+
+
+
+
+
+
+
+Chocolate | ½ medium spaghetti squash
+1 Tbls margarine
+1 can Bubbly Water – lime (12oz)
+
+
+1 square Ghirardelli Dark Chocolate 92% | Microwave | Myself | Walked to kitchen to prepare and sat at computer to work | Sat at computer","Ingredients:
+- ½ medium spaghetti squash
+- 1 Tbls margarine
+- 1 can Bubbly Water – lime (12oz)
+- 1 square Ghirardelli Dark Chocolate 92%",95.0,123.0,28.0,0,0.0,0
+2216,2023-06-09 17:23:00,"06/9/23/5:23pm | BBQ | 1 piece sauage
+3 oz pulled chicken
+3 oz Brisket
+1 cup collard greens
+1 serving banana pudding | At Mission BBQ | Mission BBQ | Rest, 20 min Walk and 15 min drive to restaurant | Walk around shopping mall","Ingredients:
+- 1 piece of sausage (ingredients may vary, but typically include pork, water, salt, spices, and nitrate or nitrite)
+- 3 oz pulled chicken (chicken, salt, pepper, and BBQ sauce)",88.0,140.0,52.0,0,0.0,0
+2216,2023-06-09 20:53:00,"06/09/23
+8:53pm | Kind Frozen Ice Cream Bar
+
+Bubly Lime | 1 bar
+
+
+
+12 oz | Can | myself | Relaxing – watching TV | Relaxing – watching TV","Ingredients:
+- Ice cream (Ice, sugar, milk, cream, skim milk, corn syrup, whey protein concentrate, milkfat, mono and diglycerides, guar gum, carrageenan, annatto extract [for color],",96.0,131.0,35.0,0,0.0,0
+2216,2023-06-10 11:53:00,"6/10/23 11:53am | Spaghetti Squash
+Sausage
+Water | ½ medium spaghetti squash
+1 Tbls margarine
+2 Pieces Sausage
+1 can Bubbly Water – lime (12oz) | Microwave | Myself | Computer work and relaxing | Sitting and eating (25 min)
+Walk (35)","Ingredients:
+- ½ medium spaghetti squash
+- 1 Tablepoon margarine
+- 2 pieces sausage
+- 1 can Bubbly Water – lime (12oz)
+
+Carbs: Approximately 45",97.0,116.0,19.0,0,0.0,0
+2216,2023-06-10 12:53:00,6/10/23/12:53pm | Bubly Blackberry | 12 oz can | Can | Myself | Walk | Walk,"Ingredients: Water, Carbon Dioxide, Natural Flavor, Sodium Benzoate (to protect taste), Potassium Benzoate (to protect taste), Calcium Disodium Edetate (to protect flavor), Phosphoric Acid, Natural",89.0,100.0,11.0,0,0.0,0
+2216,2023-06-10 14:11:00,"6/10/23 2:11pm | Spiked Lemonade
+
+Almonds – Smokehouse flavor | 10 oz can
+
+
+15 almonds | Can
+
+
+Can | Myself | Walk | Relax and do some computer work","Ingredients: Almonds (Smokehouse flavor) - Ingredients may vary, but typically include: Almonds, Vegetable Oil, Paprika, Garlic Powder, Onion Powder, Salt, Natural Smoke Flavor, Sugar, Spices, Mal",90.0,111.0,21.0,0,0.0,0
+2216,2023-06-10 14:23:00,6/10/23 2:23pm | Bubly Water – Blackberry | 12 oz can | Can | Myself | Relax | Relax/computer work,"Ingredients: Water, Carbon Dioxide, Natural Flavor, Sucralose, Potassium Benzoate (Preservative), Phosphoric Acid, Sodium Benzoate (Preservative), Calcium Disodium Edetate (",86.0,118.0,32.0,0,0.0,0
+2216,2023-06-10 15:19:00,6/10/23 3:19pm | Peanut Butter and Jelly Sandwich | ½ Peanut Butter and Jelly sandwich on wheat bread | Self prepared – materials from grocery | Myself | Relax | Housework (10 min) Relax,"Ingredients:
+- Peanut Butter: typically contains roasted peanuts, salt, and sometimes sugar or sweeteners. No additives were specified in the input.
+- Jelly: typically contains fruit, sugar, and pectin as a thickener. No",87.0,120.0,33.0,0,0.0,0
+2216,2023-06-10 17:18:00,"6/10/23 5:18pm | Ramen Chicken flavored
+Peach Truly 
+Nutter Butter | Ramen Chicken – ½ package
+Peach Truly – 12oz
+1 Nutter Butter | Self prepared | Myself | Relax | Relax","Based on the given information, the following is a list of ingredients for the described meal:
+
+Ingredients:
+- Ramen Chicken – ½ package: This likely includes the ramen noodles and the seasoning packet for the chicken flavor. The exact ingredients can vary",93.0,118.0,25.0,0,0.0,0
+2216,2023-06-10 21:18:00,"6/10/23 9:18pm | Ramen Chicken flavored
+Pulled Chicken
+BBQ sauce
+Cherry Truly
+Kind Frozen Ice Cream Bar
+Crackers and cheese | Ramen Chicken flavored ½ package
+Pulled Chicken 2 oz
+BBQ sauce
+Cherry Truly 12oz
+1 Kind Frozen Ice Cream Bar
+Almond crackers – 12
+1 slice Pepper Jack cheese | Self prepared contents from grocery story | Myself | Relax (50 min) walking (10 min) | Relax","Ingredients:
+- Ramen Noodles: [Unknown, check package for specific ingredients and quantities]
+- Chicken: 2 oz (pulled)
+- BBQ sauce: [Unknown, check label for specific ingredients]
+- Cherry Truly: 12",95.0,123.0,28.0,0,0.0,0
+2216,2023-06-11 07:30:00,"6/11/23 
+7:30am | Water w/medicine |  | Self | Myself | Sleeping | Relax","Based on the given information, there are no ingredients listed for the food item described. The entry indicates that it was water with medicine consumed at 7:30am while the person was still sleeping and relaxing. Therefore, there are no carbohydrates listed in this food item.",102.0,104.0,2.0,0,0.0,0
+2216,2023-06-11 09:50:00,"6/11/23
+9:50 am | Egg
+Water | 2 Eggs
+1 oz cheese
+12 oz Bubly Water Blackberry | Self | Myself | Relax | Relax","Ingredients: [""2 Eggs"", ""1 oz cheese"", ""12 oz Bubly Water Blackberry""],
+Carbs: approximately 2.5g (this value is an estimation based on the given ingredients. The exact amount may vary depending on the specific brand and serving",99.0,108.0,9.0,0,0.0,0
+2216,2023-06-11 12:23:00,"6/11/23
+12:23pm | Water
+Celery w/peanut butter | 12 oz Bubly Blackberry
+3 celery stalks
+5 TBLS Peanut Butter | Self | Myself | Walk | Watch TV","Ingredients:
+- Celery: 3 stalks
+- Peanut Butter: 5 tablespoons
+- Water: 12 oz (Bubly Blackberry)
+
+The celery and peanut butter do not come with a specified brand or additional ingredients",94.0,107.0,13.0,0,0.0,0
+2216,2023-06-11 13:48:00,"6/11/23
+1:48pm | Crackers, cheese and Mt. Dew | 12 almond crackers and 2 slices Pepper Jack Cheese
+Diet Mt. Dew (7.5 oz) | Self | Myself | Watch TV | Watch TV","Ingredients:
+- Almond crackers: Enriched flour (wheat flour, niacin, reduced iron, thiamin mononitrate, riboflavin, folic acid), Soybean oil, Salt, Sugar, Leavening (baking s",97.0,114.0,17.0,0,0.0,0
+2216,2023-06-11 17:18:00,"6/11/23
+5:18pm | Salad, Pizza, Iced Tea/Lemonade | Garden salad (lettuce (3iz), tomato (2 slices, onion, black olives (6) and ranch dressing (2 Tbls)
+Meat lovers pizza – 2 ½ slices (thin crust, sausage, pepperoni)
+20oz unsweet iced tea with a splash of lemonade | Basil Restaurant | Restaurant | House work (30 min) Walked to restaurant (30 min) | Walk home (20 min), house work 40 min)","Ingredients:
+- Lettuce (3 cups)
+- Tomato (2 slices)
+- Onion
+- Black olives (6)
+- Ranch dressing (2 Tablespoons)
+- Sausage (approximately 150g",88.0,162.0,74.0,25,4050.0,1
+2216,2023-06-11 21:20:00,"6/11/23
+9:20pm | Kind Bar Frozen Treat
+
+
+
+
+Bubly Blackberry | 1 Kind Frozen Ice Cream Bar – Dark Chocolate/Peanut
+
+1 can 12oz | Grocery store | Myself | Watching TV | Watching TV","Based on the provided information, the food item consists of one Kind Frozen Ice Cream Bar with flavors Dark Chocolate and Peanut, and one can of Bubly Blackberry soda. Here are the ingredients for each item:
+
+Kind Frozen Ice Cream Bar –",75.0,126.0,51.0,0,0.0,0
+2216,2023-06-12 05:45:00,"6/12/23
+5:45 am | Bubly Blackberry w/medicine | 1 can 12oz | Grocery store | Myself | Sleeping | Packing car (15 min), driving (45 min)","Based on the given information, the food item is a can of Bubly Blackberry sparkling water. The ingredients list for Bubly Blackberry sparkling water may vary slightly depending on the batch, but generally includes the following:
+
+Ingredients: Carbonated water,",103.0,139.0,36.0,0,0.0,0
+2216,2023-06-12 09:15:00,"6/12/23
+Approx. 9:15am | Junior Mints | 1 serving | Grocery store | Myself | Driving | Driving","Ingredients: Dextrose, Corn Syrup, Partially Hydrogenated Soybean Oil, Cocoa (Processed with Alkali), Cornstarch, Artificial Flavor, High Fructose Corn Syrup, Salt, Sodium Caseinate, Mono",84.0,106.0,22.0,0,0.0,0
+2216,2023-06-12 11:40:00,"6/12/23
+11:40am | KitKat Duo Mint and Dark Chocolate | 1 stick KitKat | Grocery store | Myself | Driving | Driving","Ingredients: Milk chocolate (sugar, cocoa butter, chocolate, skim milk, lactose (milk), milkfat, soy lecithin, PGPR, emulsifier), Dark chocolate (chocolate, sugar, cocoa butter,",104.0,130.0,26.0,0,0.0,0
+2216,2023-06-12 13:15:00,"6/12/23
+Approx. 1:15pm | Chicken sandwich and iced tea | McChicken Sandwich and Unsweet Iced Tea (20 oz) | McDonalds | McDonalds | Driving 20 min; getting dressed 20 min, Driving 20 min | Sitting in a meeting","Ingredients:
+- McChicken Sandwich: Chicken breast, McChicken patty (chicken, water, seasoning), lettuce, onion, tomato, mayonnaise, pickles, dill pickle slices, buttermilk biscuit",97.0,160.0,63.0,40,6400.0,1
+2216,2023-06-12 17:49:00,"6/12/23
+5:49pm (drink)
+5:57pm (food) | Iced tea /lemonade,
+Corn on the cob, cole slaw and Garden Salad, plus Lemon Spritz | Iced tea (18 oz)/lemonade(2oz)
+Corn on the cob – I cob, cole slaw (3/4 cup) and Garden Salad (1 ½ cups) ranch dressing
+Alcohol/lemon drink | Glory Days | Glory Days | Computer work (20 min) walk to car (20 min) driving (20 min) | Walk to car (5 min( Drive home (5 min) talk on phone 10 min, Walk the dog 20 min) relax 20 min)","Ingredients:
+- Iced tea: tea leaves, sugar (optional), lemon (optional), water
+- Lemonade: water, lemon juice, sugar
+- Corn on the cob: corn
+- Cole slaw: cabbage, carrots, mayonnaise, vine",90.0,161.0,71.0,35,5635.0,1
+2216,2023-06-13 08:40:00,"6/13/23
+8:40am | Breakfast Sandwich, Iced Tea | 1 Turkey Bacon, Cheddar and Egg White Sandwich,
+Iced Black Tea Lemonade – 24oz | Starbucks | Starbucks | Housework (10 min), Shower/Get ready for work (50 min) | Drive (20 min), Walk to office (10 min), Work at desk (30 min)","Ingredients:
+- Turkey bacon (presumably contains turkey, bacon, and possibly salt, sugar, and nitrites)
+- Cheddar cheese (contains milk, salt, and possibly other additives)
+- Egg whites
+- Iced tea",101.0,144.0,43.0,10,1440.0,1
+2216,2023-06-13 12:05:00,"6/13/23
+12:05pm | Mediterranean Bowl – Panera | 1 Mediterranean Bowl | Panera | Panera | Working at Computer (55min), Walk to meeting (5 min) | Walk from meeting (5min) Work at Computer","Based on the given information, the Mediterranean Bowl from Panera contains the following ingredients:
+
+Ingredients:
+- Mediterranean vegetables (likely includes tomatoes, cucumbers, and bell peppers)
+- Hummus
+- Falafel
+- Lentils",106.0,154.0,48.0,50,7700.0,1
+2216,2023-06-13 17:55:00,"6/13/23
+5:55pm | Chicken, Vegetables, Salad and Rice | Breaded Chicken (5oz), Spinach Salad with Onions and Tomatoes (1/2 serving), 1 cup zucchini, 1 cup jasmine rice | Sodexo | Sodexo | Walking to meeting (15 min) setting up for meeting and greeting folks (45min) | Sitting in meeting","Ingredients:
+- Chicken: 5oz (approximately 142g) - Breading (flour, water, eggs, breadcrumbs, spices, salt, pepper)
+- Spinach Salad: 1/2 serving - Sp",96.0,148.0,52.0,65,9620.0,1
+2216,2023-06-13 22:56:00,"6/13/23
+10:56pm | KitKat Duo Mint and Dark Chocolate
+Chocolate cake w/frosting | 2 sticks KitKat
+
+¼ slice | Grocery store | Myself | Watching TV | Watching TV (30min), Sleeping (30 min)","Ingredients:
+- KitKat Duo Mint and Dark Chocolate: Chocolate, Sugar, Cocoa Butter, Skim Milk, Lactose (Milk), Milkfat, Cocoa Solids, Vegetable Oil (Palm Kernel",117.0,152.0,35.0,80,12160.0,1
+2216,2023-06-14 06:34:00,"6/14/23
+6:34am | Water
+Medicine | 1 can 12oz Bubly - Lime | Grocery | Myself | Slept | Worked at Computer","Based on the given information, the food item consumed is a can of 12oz Bubly - Lime, which is identified as a beverage. The ingredients list for Bubly Lime is typically as follows:
+
+Ingredients: Carbonated Water, Natural",110.0,110.0,0.0,0,0.0,0
+2216,2023-06-14 08:05:00,"6/14/23
+8:05am | Eggs | 2 large eggs scrambled with Pam | Grocery | Myself | Worked at computer (55 min) prepared eggs at stove (5 min) | Drove to appointment (20 min), Worked at computer (40 min)","Ingredients:
+- 2 large eggs
+- Pam cooking spray
+
+Carbs: 0g (Eggs contain no significant amount of carbs)",101.0,108.0,7.0,0,0.0,0
+2216,2023-06-14 11:55:00,"6/14/23
+11:55am | Pigs in a Blanket
+Water | 6-8 mini hot dogs wrapped in crescent rolls | Grocery | Myself | Worked at computer (35), Prepared lunch (5 min), Drove to pick up dog (20min) | Worked at computer","Ingredients: [6-8 mini hot dogs, 1 can of crescent rolls]
+
+Carbs: Approximately 45g (based on a standard 12 oz can of crescent rolls, which contains about 45g of carbs)",101.0,167.0,66.0,55,9185.0,1
+2216,2023-06-14 17:18:00,"6/14/23
+5:18pm | Cracker and Cream Cheese – Chive | 10 Almond Crackers and 2TBLS cream cheese | Grocery | Myself | Baking (20min), Computer work (40min) | Cooking dinner and baking (40), driving to friends (20min)","Ingredients:
+- 10 Almond Crackers
+- 2 tablespoons (32 grams) of Cream Cheese
+- Chives (for garnish, quantity not provided)
+
+Carbs:
+Approximately 35g (",103.0,145.0,42.0,5,725.0,1
+2216,2023-06-14 18:55:00,"6/14/23
+6:55pm | BBQ Chicken, Macaroni salad and Iced Tea | 1 large BBQ chicken thigh,
+½ cup macaroni salad and 12oz iced tea | Grocery | Myself | Baking preparing dinner (45min) Driving (15 min) | Chatting with friend (45min) driving (15 min)","Ingredients:
+- 1 large BBQ chicken thigh
+- ½ cup macaroni salad
+- 12oz iced tea
+
+For the BBQ Chicken:
+- Chicken thigh
+- BBQ sauce (ingredients may include: tomato sauce",116.0,183.0,67.0,50,9150.0,1
+2216,2023-06-14 19:45:00,"6/14/23
+7:45pm | Chocolate cake and ice cream | ½ slice chocolate cake
+1 scoop lactade ice cream | Grocery | Myself | Driving (30 min), moving furniture (30 min) | Driving (15 min), relaxing","Ingredients:
+- Chocolate cake: Flour, sugar, cocoa powder, baking powder, baking soda, salt, eggs, milk, vegetable oil, vanilla extract, chocolate chips
+- ½ slice chocolate cake: Approx. 150g (",164.0,164.0,0.0,25,4100.0,1
+2216,2023-06-14 21:10:00,"6/14/23
+9:10pm | Iced Tea and Salad | 3 cups salad and ½ tomato | Grocery | Myself | Drive (15 min), chatting with friends (20 min) house work (15 min) relax (10 min) | ","Ingredients:
+- Iced Tea: tea leaves, water, sugar or sweetener (optional), lemon (optional)
+- Salad:
+  - 3 cups lettuce or salad greens
+  - ½ tomato
+
+Carbs:
+The exact carb",123.0,154.0,31.0,45,6930.0,1
+2216,2023-06-14 21:50:00,"6/14/23
+9:50pm | Iced Tea and Almonds | 12oz Iced Tea
+8 Street Corn Almonds | Grocery | Myself | Watch TV, Computer work | Watch TV, Computer work","Ingredients:
+- Iced Tea: Water, tea leaves, sugar (may vary depending on brand), lemon or other flavors (optional)
+- 12oz Iced Tea: No specific ingredient list provided, assume no calories from this item as it's",154.0,154.0,0.0,30,4620.0,1
+2216,2023-06-15 14:05:00,"6/15/23
+2:05pm | Pigs in a Blanket,
+Macaroni salad | 6 mini hot dogs wrapped in crescent rolls, ½ cup macaroni salad | Grocery | Myself | Meeting (30 min) walk to car (10 min) drive home (20 min) | Pack (30min) drive to airport (30min)","Ingredients:
+- 6 mini hot dogs
+- 6 crescent rolls
+- ½ cup macaroni salad (ingredients may include: macaroni, mayonnaise, vinegar, sugar, salt, pepper, onion, celery, hard-",95.0,155.0,60.0,25,3875.0,1
+2216,2023-06-15 15:19:00,"6/15/23
+3:19pm |  | Vente Passion tea unsweetened | Starbucks | Starbucks | Drive to airport (30 min) walk around airport (30 min) | Walk around airport (60 min)","The Vente Passion Tea unsweetened from Starbucks does not contain any added sugars, so the ingredient list would be as follows:
+
+Ingredients: Black tea, natural flavors, citric acid, and rosehips.
+
+As for the",148.0,148.0,0.0,5,740.0,1
+2216,2023-06-16 08:45:00,"6/16/23
+8:45am | Fruit, egg, banana | 1 cup assorted fruit – melon, blueberries, strawberries, ½ grape; 1 banana with 2 tbls peanut butter and 2 medium eggs | Grocery | Myself | Sleep (30) Relax (15), Prepare meal (15) | Computer work (30), Get dressed (15), Walk (15)","Ingredients: [""1 cup assorted fruit (melon, blueberries, strawberries)"", ""1 banana"", ""2 tablespoons peanut butter"", ""2 medium eggs""]
+
+Carbs: Approximately 60g (assuming an average of 1",100.0,136.0,36.0,0,0.0,0
+2216,2023-06-16 12:35:00,"6/16/23
+12:35pm
+
+
+12:45pm
+
+
+12:55pm
+
+
+
+
+1:16pm | Unsweet iced tea/lemonade (12oz)
+
+Carrot soup (1 cup)
+
+Chicken Pot Pie – 1 serving
+10 tator tots
+
+
+Mint Chocolate Chip Ice Cream – 2 scoops | Unsweet iced tea/lemonade (12oz)
+
+Carrot soup (1 cup)
+
+Chicken Pot Pie – 1 serving
+10 tator tots
+
+Mint Chocolate Chip Ice Cream – 2 scoops | Restaurant | Restaurant | Walk (5 min), Take shower and get dressed (20 min) relax 30, Walk (10 min) | Work (30 min), Relax/Watch TV (30 min)","Ingredients:
+- Unsweet iced tea/lemonade (12oz): tea, lemon, sugar or artificial sweetener (optional), water
+- Carrot soup: carrots, vegetable broth, onion, garlic, olive oil, salt, pepper",90.0,138.0,48.0,0,0.0,0
+2216,2023-06-16 19:09:00,"6/16/23
+7:09pm | Salad
+Iced Tea | Garden salad – Romaine lettuce, with approx. 5 cherry tomatoes, 1 slice onion, 5 green olives, ½ red bell pepper, 1 ½ tbls Vidalia onion dressing | Grocery Store | Myself | Computer work (50 min), prepare salad (10min) | Relax/Watch TV (45 min) walk (15 min)","Ingredients:
+- Romaine lettuce
+- 5 cherry tomatoes
+- 1 slice onion
+- 5 green olives
+- ½ red bell pepper
+- Vidalia onion dressing
+
+Carbs: Approx. 15g (",101.0,121.0,20.0,0,0.0,0
+2216,2023-06-16 21:08:00,"6/16/23
+9:08pm (approx.) | Banana split | ½ banana, ½ cup vanilla ice cream, 10 dark chocolate peanut m&m’s ¼ cup whipped cream, 1tbls chocolate sauce | Grocery Store | myself | Relax/watch TV/computer work (40 min), walk (20 min) | Do dishes (10 min), Relax/watch TV/computer work (50 min)","Ingredients:
+- ½ banana
+- ½ cup vanilla ice cream
+- 10 dark chocolate peanut M&Ms
+- ¼ cup whipped cream
+- 1 tbsp chocolate sauce
+
+Carbs:
+Approximately 65",116.0,153.0,37.0,30,4590.0,1
+2216,2023-06-17 08:35:00,"6/17/23
+8:35am | Mixed fruit and juice | 2 slices Melon, 1 strawberry, 15 blueberries, whip cream (¼ cup) 1 piece of pineapple
+Grapefruit juice (2oz juice, 2 oz water) | Grocery | Myself | Sleep (30 min), emptied dishwasher and house pick up (15 min), prepared breakfast (15 min) | Computer work (15 min), clean up dishes (15 min), great ready for the day (30 min)","Ingredients: [""2 slices melon"", ""1 strawberry"", ""15 blueberries"", ""¼ cup whip cream"", ""1 piece of pineapple"", ""Grapefruit juice (2oz)"", ""2 oz water""],
+
+Carbs: Approximately",97.0,143.0,46.0,5,715.0,1
+2216,2023-06-17 20:45:00,"6/17/23
+8:45pm
+
+
+
+
+
+
+
+
+
+
+
+
+9:53pm | Banana split
+Iced Tea/Water
+
+
+
+
+
+
+
+
+
+
+
+
+
+12 Almonds
+Water 8oz
+2 vitamin C drops | ½ banana, ½ cup vanilla ice cream, 14 dark chocolate peanut m&m’s ¼ cup whipped cream, 1tbls chocolate sauce
+Unsweet tea – 2 oz, Water 8oz)
+
+12 Almonds
+Water 8oz
+2 vitamin C drops | Grocery Store | myself | Walk (30 min), Shower (15 min), Prep dessert (15 min)
+
+
+
+
+
+
+
+
+TV/computer (60 min) | Do dishes (5 min), Relax/watch TV/computer work (55 min)
+
+
+
+
+
+
+
+
+
+
+TV/computer (60 min)","Ingredients:
+- 1 banana
+- ½ cup vanilla ice cream
+- 14 dark chocolate peanut M&Ms
+- ¼ cup whipped cream
+- 1 tbsp chocolate sauce
+- 2 oz iced tea
+- 8",82.0,136.0,54.0,0,0.0,0
+2216,2023-06-18 07:30:00,"6/18/23
+7:30am (approx. water and medicine)
+8:23am
+
+
+8:58am
+
+9:55am | Mixed fruit
+Eggs
+Juice
+
+
+
+
+
+2 eggs, 1tbls chili sauce
+
+Water | Fruit – watermelon, 15 blueberries, 2 strawberries, melon, ¼ cup whipped cream
+2 eggs, 1tbls chili sauce
+
+Water 16.9 oz | Grocery | Myself | Sleep/relax (45 min), empty dishwasher, prep breakfast (15 min) | Get ready for the day (40 min), computer work (10 min), drive to church (10 min)","Ingredients:
+- Mixed fruit: apple, banana, orange, grapes, kiwi (assuming these are the types of fruit mentioned)
+- Eggs: 4 in total, no specific mention of other ingredients used in cooking (e.g., oil,",108.0,148.0,40.0,15,2220.0,1
+2223,2023-10-11 16:00:00,"10/11/2023 | 4:00 pm | Sassia seed 
+And chrysanthemum |  |  |  |  | ","I cannot provide an exact analysis of the given food entry as it is not a specific dish or recipe, but rather an mention of two ingredients: Sassia seed and Chrysanthemum. Here's some general information about these ingredients and their approximate nutritional values:
+
+In",140.0,160.0,20.0,25,4000.0,1
+2223,2023-10-12 08:30:00,10/12/2023 | 8:30 am | Unknown |  |  | myself |  | ,"I cannot determine the ingredients or the number of carbs based on the given information. The information provided only includes the date, time, and the person who will be consuming the food, which is yourself. There is no information about what food will be consumed or its nutritional content.",164.0,172.0,8.0,120,20640.0,1
+2224,2023-10-23 12:30:00,"10/23/23 | 8 10 1 cup of green tea with lemon
+1 piece of cheese
+8 30 1 apple
+9 50 1 cup of coffee 
+12:30 pm 1 piece of beef meat,salad spinach,lattuce, tomato,cucumber,cheese
+3 14pm 1 apple
+5 18pm 1 cup of kefir 
+6:40pm 1 cup tea with milk
+1 apple |  |  | -Myself |  | ","Ingredients:
+- 1 cup of green tea with lemon: green tea, lemon
+- 1 piece of cheese: cheese
+- 1 apple: apple
+- 1 cup of coffee: coffee
+- 1 piece of beef: beef
+- Spinach, lett",115.0,122.0,7.0,0,0.0,0
+2224,2023-10-24 13:25:00,"10/24/23 | 9 20  1 cup of coffee with milk,9 30 2 eggs ,1 piece of cheese,1/2 piece of bread
+11  40  1 piece of meat 1/2 tomato,1 piece of cheese
+12 20 1 cup of coffee with milk
+1:25pm 1 apple
+3 00 1 cup of water with lemon
+5 30 1 cup green tea of milk
+5 40 pm 1/2 pie e of bread with butter nuts
+7 10 pm 1 piese of meat,2 piese cheese
+7 50pm  water 300ml |  |  | -Myself |  | ","Ingredients:
+- 1 cup of coffee with milk: coffee, milk
+- 2 eggs: eggs
+- 1 piece of cheese: cheese
+- 1 piece of bread: bread
+- 1 piece of meat: meat
+- 1/2 tomato:",114.0,122.0,8.0,0,0.0,0
+2224,2023-10-27 15:30:00,"10/27/23 | 11 10  broccoli soup  1 cup,1 piece of meat, cheese ricotta.
+2pm water 300g
+3:30pm apple 
+5pm 2 pieces of chicken, salad tomato, cabbage olive oil
+8pm 1 cup green tea |  |  | -Myself |  | ","Ingredients:
+- 1 cup broccoli soup (assuming it's a homemade soup with the following ingredients: broccoli, water, onion, garlic, vegetable or chicken stock, milk or cream, salt, pepper)
+- 1 piece of meat",129.0,129.0,0.0,0,0.0,0
+2225,2023-10-27 10:00:00,"10/27/2023
+
+10:00 AM | Everything bagel
+
+Cream Cheese
+
+Smoked Salmon
+
+Capers
+
+Pickled red onions
+
+Hot tea
+
+2% milk | 1
+
+2 TB
+
+3 oz
+
+10
+
+2 slices
+
+3 cups
+
+¼ cup | None | myself | None | none","Ingredients: [""Everything bagel"", ""Cream Cheese"", ""Smoked Salmon"", ""Capers"", ""Pickled red onions"", ""Hot tea"", ""2% milk""],
+Carbs: Approximately 50g (This is an estimation based",148.0,163.0,15.0,70,11410.0,1
+2227,2023-10-29 08:30:00,"10/29/2023
+8:30 am | Tea
+Cookies | 1 tea with milk 
+2 cookies | Made with ¼ cup milk; no sugar | Self | Sleep/slow work | Work around the house","Ingredients:
+- Tea: Not specified in the given information
+- Cookies: Flour, Baking Soda, Baking Powder, Salt, Sugar, Egg, Butter, Vanilla Extract (Assuming standard chocolate chip cookie ingredients)
+
+For the tea",154.0,167.0,13.0,85,14195.0,1

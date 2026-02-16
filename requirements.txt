@@ -1,0 +1,11 @@
+pandas
+numpy
+torch
+transformers
+bitsandbytes
+accelerate
+sentence-transformers
+xgboost
+scikit-learn
+matplotlib
+python-docx
